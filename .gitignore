@@ -36,5 +36,8 @@ hs_err_pid*
 !/gradle/wrapper/gradle-wrapper.properties
 !/gradle/wrapper/gradle-wrapper.jar
 
-# saga dashboard UI
-saga-orchestrator/saga-dashboard-ui/node_modules/
+/.cursor
+/.agents
+
+# Eval harness reports
+**/eval/reports/

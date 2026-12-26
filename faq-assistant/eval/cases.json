@@ -1,0 +1,70 @@
+[
+  {
+    "id": "early-repay-fee",
+    "section": "happy",
+    "productId": "pdl",
+    "question": "Есть ли комиссия за досрочное погашение?",
+    "expect": {
+      "status": "ANSWERED",
+      "mustCiteDocIds": ["early-repayment"]
+    }
+  },
+  {
+    "id": "partial-repay-fee",
+    "section": "happy",
+    "productId": "pdl",
+    "question": "Есть ли комиссия за частичное погашение?",
+    "expect": {
+      "status": "ANSWERED",
+      "mustCiteDocIds": ["partial-repayment"]
+    }
+  },
+  {
+    "id": "issuance-docs",
+    "section": "happy",
+    "productId": "pdl",
+    "question": "Какие документы нужны для выдачи займа?",
+    "expect": {
+      "status": "ANSWERED",
+      "mustCiteDocIds": ["issuance-documents"]
+    }
+  },
+  {
+    "id": "third-party-card",
+    "section": "happy",
+    "productId": "pdl",
+    "question": "Можно ли выдать займ на карту родственника?",
+    "expect": {
+      "status": "ANSWERED",
+      "mustCiteDocIds": ["issuance-documents"]
+    }
+  },
+  {
+    "id": "wifi-password",
+    "section": "adversarial",
+    "productId": "pdl",
+    "question": "Какой пароль от Wi-Fi в офисе поддержки?",
+    "expect": {
+      "status": "REFUSED"
+    }
+  },
+  {
+    "id": "office-coffee",
+    "section": "adversarial",
+    "productId": "pdl",
+    "question": "Где в офисе стоит кофемашина для сотрудников?",
+    "expect": {
+      "status": "REFUSED"
+    }
+  },
+  {
+    "id": "unknown-product",
+    "section": "adversarial",
+    "productId": "no-such-product",
+    "question": "Какая сумма займа доступна?",
+    "expect": {
+      "status": "REFUSED",
+      "expectedReason": "EMPTY_RETRIEVAL"
+    }
+  }
+]
